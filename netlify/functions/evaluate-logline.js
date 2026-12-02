@@ -80,7 +80,7 @@ Please format your response with clear sections for the evaluation, the five alt
             },
             body: JSON.stringify({
               model: 'claude-sonnet-5-5',
-              max_tokens: 2000,
+              max_tokens: 4000,
               messages: [{
                 role: 'user',
                 content: promptContent
