@@ -95,7 +95,7 @@ Please format your response with clear sections for the evaluation, the five alt
             console.log('Claude API success');
             return {
               success: true,
-              content: data.content[0].text,
+              content: data.content.filter(b => b.type === 'text').map(b => b.text).join(''),
               provider: 'Claude'
             };
           }
