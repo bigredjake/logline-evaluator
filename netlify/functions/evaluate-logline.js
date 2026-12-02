@@ -42,7 +42,7 @@ Other Notes:
 • There are different types of loglines, but ones that are based in more formal writing do not perform as well unless the concept is so compelling it doesn't matter how the sentence(s) are structured. Feel free to experiment with structure, but prioritize clarity first, then emotional intrigue second, and brevity third.
 
 Please do the following:
-1. **Evaluate** how well the logline achieves these goals, noting any weaknesses, redundancies, or missed opportunities to hook the reader.
+1. **Evaluate** how well the logline achieves these goals, noting any real weaknesses, redundancies, or missed opportunities to hook the reader. Keep the evaluation focused: a short list of what works, then only the 3 or 4 most important weaknesses. Do not nitpick. The punctuation guideline above is for the alternative loglines you write, so do not criticize the original logline's punctuation or minor style choices. Do not repeat the writer's context notes back to them.
 2. Then, **provide five alternative loglines** that maintain the intended concept but improve clarity, emotional impact, brevity, marketability, or intrigue while staying within the definition of a logline above.
 3. Make sure each alternative includes, not necessarily in this order:
    • The main character or group (with a defining trait or role)
@@ -61,7 +61,7 @@ Please do the following:
 • **1-2 interesting details about the story:** ${formData.storyDetails}
 • **Logline:** ${formData.logline}
 
-Please format your response with clear sections for the evaluation, the five alternatives, and the five possible titles.`;
+Please format your response with clear sections for the evaluation, the five alternatives, and the five possible titles. Use plain text only, with no markdown symbols such as # or *.`;
 
     // Function to call Claude API
     async function callClaude() {
