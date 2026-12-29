@@ -1,0 +1,2 @@
+[functions."keep-awake"]
+  schedule = "@daily"
