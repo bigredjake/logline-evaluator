@@ -79,7 +79,7 @@ Please format your response with clear sections for the evaluation, the five alt
               'anthropic-version': '2023-06-01'
             },
             body: JSON.stringify({
-              model: 'claude-sonnet-5-6',
+              model: 'broken-on-purpose-test',
               max_tokens: 4000,
               messages: [{
                 role: 'user',
