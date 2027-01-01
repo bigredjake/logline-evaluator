@@ -79,7 +79,7 @@ Please format your response with clear sections for the evaluation, the five alt
               'anthropic-version': '2023-06-01'
             },
             body: JSON.stringify({
-              model: 'claude-sonnet-5-5',
+              model: 'claude-sonnet-5-6',
               max_tokens: 4000,
               messages: [{
                 role: 'user',
@@ -134,13 +134,12 @@ Please format your response with clear sections for the evaluation, the five alt
             'Authorization': `Bearer ${process.env.OPENAI_API_KEY}`
           },
           body: JSON.stringify({
-            model: 'gpt-4o',
+            model: 'gpt-6-luna',
             messages: [{
               role: 'user',
               content: promptContent
             }],
-            max_tokens: 2000,
-            temperature: 0.7
+            max_completion_tokens: 4000
           })
         });
 
